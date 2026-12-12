@@ -5,7 +5,7 @@ Plan de aprendizaje práctico organizado en **2 bloques diarios de 40 minutos**:
 - **Bloque B (Asistente & Tokens):** Configuración de asistentes (`AGENTS.md` / `CLAUDE.md`), prompts C-T-R-F y optimización de costos.
 
 ## Progreso General
-- [ ] **Semana 1:** Entorno Configurable, APIs y Salidas Estructuradas (0/10)
+- [x] **Semana 1:** Entorno Configurable, APIs y Salidas Estructuradas (0/10)
 - [ ] **Semana 2:** Embeddings y RAG (0/10)
 - [ ] **Semana 3:** Tool Calling, Agentes y Claude (0/10)
 - [ ] **Semana 4:** Evaluación (Evals), Seguridad y Costos (0/10)
